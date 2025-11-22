@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>QR Scanner</title>
+	<link rel="icon" type="image/x-icon" href="img/scan.png"/>
+	<script type="text/javascript" src="https://webqr.com/llqrcode.js"></script>
+	<script type="text/javascript" src="https://apis.google.com/js/plusone.js"></script>
+	<script type="text/javascript" src="https://webqr.com/webqr.js"></script>
+	<link rel="stylesheet" href="css/scannerStyling.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+	<script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+</head>
+<body class="light-mode">
+	<button id="theme-toggle" class="theme-toggle-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+		<span id="theme-text">Dark</span>
+	</button>
+	<div id="main">
+		<div id="header">
+			<div class="header-top">
+				<button class="selector btn1 rounded-btn" onclick="window.location='qrgenerator.html'">
+					<i class="fa fa-qrcode"></i>&nbsp; Generate QR
+				</button>
+				<p id="mp1">QR Code Scanner</p>
+			</div>
+
+			<div id="instructions" class="instructions-box">
+				<h3><i class="fa fa-info-circle"></i> How to Use</h3>
+				<div class="instructions-content">
+					<p><strong>Method 1 - Camera Scan:</strong> Click "Scan QR" to use your device camera. Point it at a QR code to scan.</p>
+					<p><strong>Method 2 - Upload Image:</strong> Click "Upload QR" to select an image file containing a QR code from your device.</p>
+					<p><strong>Result:</strong> The decoded content will appear below. If it's a URL, you can click to open it!</p>
+					<p><strong>Tip:</strong> Make sure the QR code is clear and well-lit for best scanning results.</p>
+				</div>
+			</div>
+
+			<div id="mainbody">
+				<div class="scanner-container">
+					<div class="button-group">
+						<button class="selector btn rounded-btn" id="webcamimg" onclick="setwebcam()">
+							<i class="fa fa-binoculars"></i> Scan QR
+						</button>
+						<button class="selector btn rounded-btn" id="qrimg" onclick="setimg()">
+							<i class="fa fa-upload"></i> Upload QR
+						</button>
+					</div>
+					<div id="outdiv"></div>
+					<div id="imghelp"></div>
+				</div>
+				<div id="result"></div>
+			</div>
+		</div>
+	</div>
+	<canvas id="qr-canvas" align="center" width="400" height="600"></canvas>
+	<script src="js/scanner.js"></script>
+	<script type="text/javascript" src="js/scanner-theme.js"></script>
+</body>
+</html>

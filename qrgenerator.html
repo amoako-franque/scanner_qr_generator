@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>QR Generator</title>
+        <link rel="icon" type="image/x-icon" href="img/generate.png" />
+        <link rel="stylesheet" href="css/generatorStyling.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+        <script src="https://kit.fontawesome.com/yourcode.js" crossorigin="anonymous"></script>
+    </head>
+
+    <body class="light-mode">
+        <button id="theme-toggle" class="theme-toggle-btn" title="Toggle Dark/Light Mode"
+            aria-label="Toggle Dark/Light Mode">
+            <span id="theme-text">Dark</span>
+        </button>
+        <div id="header">
+            <div class="header-top">
+                <button class="selector btn1 rounded-btn" onclick="window.location='scanner.html'">
+                    <i class="fa fa-binoculars"></i>&nbsp; Scan QR
+                </button>
+                <p id="mp1">QR Code Generator</p>
+            </div>
+
+            <div id="instructions" class="instructions-box">
+                <h3><i class="fa fa-info-circle"></i> How to Use</h3>
+                <div class="instructions-content">
+                    <p><strong>Step 1:</strong> Enter any text, URL, or data in the input field below</p>
+                    <p><strong>Step 2:</strong> Press Enter or click outside the input field to generate your QR code
+                    </p>
+                    <p><strong>Step 3:</strong> Your QR code will appear on the right side - you can scan it with any QR
+                        code reader!</p>
+                    <p><strong>Tip:</strong> You can generate QR codes for websites, contact information, Wi-Fi
+                        passwords, and more!</p>
+                </div>
+            </div>
+
+            <div id="main">
+                <div class="box1">
+                    <div id="inputs">
+                        <input type="text" class="form-control" placeholder="Enter your text, URL, or data here..."
+                            id="data" />
+                        <div id="msg">Press Enter or click outside the box to generate QR Code</div>
+                    </div>
+                    <div id="outputbox">
+                        <img src="img/qrcode.png" alt="QR Code will appear here" />
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="https://cdn.rawgit.com/davidshimjs/qrcodejs/gh-pages/qrcode.min.js"></script>
+        <script type="text/javascript" src="js/script.js"></script>
+    </body>
+
+</html>
